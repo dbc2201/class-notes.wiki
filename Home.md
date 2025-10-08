@@ -50,7 +50,7 @@ For each component, test:
 ## 🎯 Getting Started
 
 1. **Choose a component** from the development order
-2. **Review this template** for the component structure
+2. **Review the Component Templates** for the component structure
 3. **Write tests first** based on the component requirements
 4. **Implement the component** following the structure
 5. **Ensure tests pass**
