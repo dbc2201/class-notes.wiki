@@ -7,3 +7,4 @@ Welcome to the class-notes wiki!
 - [Package Structure](https://github.com/dbc2201/class-notes/wiki/%F0%9F%93%A6-Package-Structure)
 - [Data Models](https://github.com/dbc2201/class-notes/wiki/%F0%9F%93%8B-Data-Models)
 - [Local Storage Schema](https://github.com/dbc2201/class-notes/wiki/%F0%9F%92%BE-Local-Storage-Schema)
+- [Testing Strategy](https://github.com/dbc2201/class-notes/wiki/%F0%9F%A7%AA-Testing-Strategy)
