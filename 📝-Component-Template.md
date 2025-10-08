@@ -32,7 +32,7 @@ export default ComponentName;
 ```
 
 ```typescript
-// src/components/[category]/[ComponentName]/ComponentName.types.ts
+// src/components/[category]/[ComponentName]/ComponentNameProps.types.ts
 export interface ComponentNameProps {
   prop1: string;
   prop2: boolean;
