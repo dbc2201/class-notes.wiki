@@ -4,3 +4,4 @@ Welcome to the class-notes wiki!
 
 - [Project Architecture](https://github.com/dbc2201/class-notes/wiki/%F0%9F%8F%97%EF%B8%8F-Project-Architecture)
 - [Component Hierarchy](https://github.com/dbc2201/class-notes/wiki/%F0%9F%8C%B2-Component-Hierarchy)
+- [Package Structure](https://github.com/dbc2201/class-notes/wiki/%F0%9F%93%A6-Package-Structure)
