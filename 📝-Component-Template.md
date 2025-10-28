@@ -14,11 +14,7 @@ import { ComponentNameProps } from './ComponentName.types';
  * @example
  * <ComponentName prop1="value" prop2={true} />
  */
-export const ComponentName: FC<ComponentNameProps> = ({
-  prop1,
-  prop2,
-  ...rest
-}) => {
+export function ComponentName(props: ComponentNameProps){
   // Component logic here
 
   return (
