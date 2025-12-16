@@ -7,8 +7,8 @@ Components are ordered by complexity and dependencies. Build in this sequence fo
 
 1. **Button** ⭐
    - **Files**: `src/components/ui/Button/`
-   - **Props**: `variant`, `size`, `disabled`, `onClick`, `children`
-   - **Tests**: Rendering, variants, click handling, disabled state
+   - **Props**: `label`, `variant`, `size`, `disabled`, `onClick`, `type`, 
+   - **Tests**: Rendering with label, variants styles (primary, secondary, ghost), Size styles (sm, md, lg), click handling, disabled state, Button type attribute
    - **Assigned to**: Rohit Sharma (@rohit3171999)
 
 2. **Input** ⭐
