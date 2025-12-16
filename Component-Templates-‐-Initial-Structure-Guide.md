@@ -4,21 +4,48 @@ This document provides the basic HTML structure and element breakdown for each c
 
 ## 📦 UI Components
 
-### 1. Button Component
-**File**: `src/components/ui/Button/Button.tsx`
+# Button Component
 
-**HTML Elements**:
-- `<button>` - Main button element
-  - Attributes: `type`, `disabled`, `onClick`, `className`
-  - DaisyUI classes: `btn`, `btn-primary`, `btn-secondary`, `btn-ghost`, `btn-sm`, `btn-md`, `btn-lg`
+**File:** `src/components/ui/Button/Button.tsx`
 
-**Props**:
-- `children`: ReactNode
-- `variant`: 'primary' | 'secondary' | 'ghost'
-- `size`: 'sm' | 'md' | 'lg'
-- `disabled`: boolean
-- `onClick`: () => void
-- `type`: 'button' | 'submit' | 'reset'
+## HTML Elements
+- `<button>` – Main button element
+
+## Attributes
+- `type`
+- `disabled`
+- `onClick`
+- `className`
+
+## DaisyUI Classes
+- `btn`
+- `btn-primary`
+- `btn-secondary`
+- `btn-ghost`
+- `btn-sm`
+- `btn-md`
+- `btn-lg`
+
+## Props
+
+- **label**: `string`  
+  Text to be displayed inside the button
+
+- **variant**: `'primary' | 'secondary' | 'ghost'`  
+  Controls the visual style of the button
+
+- **size**: `'sm' | 'md' | 'lg'`  
+  Controls the button size
+
+- **disabled**: `boolean`  
+  Disables the button when set to `true`
+
+- **onClick**: `() => void`  
+  Callback function triggered on button click
+
+- **type**: `'button' | 'submit' | 'reset'`  
+  Defines the button behavior in forms
+
 
 ---
 
