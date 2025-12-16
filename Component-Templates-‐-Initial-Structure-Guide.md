@@ -4,20 +4,20 @@ This document provides the basic HTML structure and element breakdown for each c
 
 ## 📦 UI Components
 
-# Button Component
+### Button Component
 
 **File:** `src/components/ui/Button/Button.tsx`
 
-## HTML Elements
+### HTML Elements
 - `<button>` – Main button element
 
-## Attributes
+### Attributes
 - `type`
 - `disabled`
 - `onClick`
 - `className`
 
-## DaisyUI Classes
+### DaisyUI Classes
 - `btn`
 - `btn-primary`
 - `btn-secondary`
@@ -26,7 +26,7 @@ This document provides the basic HTML structure and element breakdown for each c
 - `btn-md`
 - `btn-lg`
 
-## Props
+### Props
 
 - **label**: `string`  
   Text to be displayed inside the button
